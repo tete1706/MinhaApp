@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MinhaApp.Views.SucessoPage"
+             Title="Sucesso">
+    <VerticalStackLayout Padding="30" HorizontalOptions="Center" VerticalOptions="Center">
+        <Label Text="Login realizado! (simulado)" FontSize="20" HorizontalTextAlignment="Center"/>
+        <Button Text="Voltar para Login" Clicked="Voltar_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>

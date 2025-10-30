@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MinhaApp.Views.LoginPage"
+             Title="Bem - Vindo (a)">
+    <VerticalStackLayout 
+        Padding="30"
+        Spacing="35"
+        VerticalOptions="Center"
+        HorizontalOptions="Center">
+
+        <Label 
+            Text="MinhaApp" 
+            FontSize="32" 
+            HorizontalOptions="Center" 
+            VerticalOptions="Center" />
+
+      
+        <Label 
+            Text="Escolha uma opção para continuar" 
+            FontSize="16" 
+            HorizontalOptions="Center" 
+            VerticalOptions="Center" />
+
+        
+        <Button Text="Entrar" Clicked="Entrar_Clicked" WidthRequest="600"/>
+        <Button Text="Cadastrar" Clicked="Cadastrar_Clicked" WidthRequest="600"/>
+    </VerticalStackLayout>
+</ContentPage>
